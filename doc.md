@@ -1,0 +1,1 @@
+i want to create a digitial marketing website to market our product and sell in large audience to growth of comapny give me a detailed prompt to crate this using html css js 
